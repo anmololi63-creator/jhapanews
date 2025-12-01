@@ -1,0 +1,17 @@
+{
+  "files": {
+    "main.css": "/jhapanews/static/css/main.f855e6bc.css",
+    "main.js": "/jhapanews/static/js/main.6d5955cc.js",
+    "static/js/453.33da72f2.chunk.js": "/jhapanews/static/js/453.33da72f2.chunk.js",
+    "static/media/logo.png": "/jhapanews/static/media/logo.3b327ca927ec69ae6ecb.png",
+    "static/media/3d.gif": "/jhapanews/static/media/3d.0c2993480d0ca8008754.gif",
+    "index.html": "/jhapanews/index.html",
+    "main.f855e6bc.css.map": "/jhapanews/static/css/main.f855e6bc.css.map",
+    "main.6d5955cc.js.map": "/jhapanews/static/js/main.6d5955cc.js.map",
+    "453.33da72f2.chunk.js.map": "/jhapanews/static/js/453.33da72f2.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f855e6bc.css",
+    "static/js/main.6d5955cc.js"
+  ]
+}
